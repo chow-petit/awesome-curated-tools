@@ -416,6 +416,7 @@ See also [R&D - Financing](#r&d-financing). We're still looking for a good Franc
 * ![**C&B +1**](https://img.shields.io/badge/C%26B-%2B1-brightgreen.svg) [Mailchimp](https://mailchimp.com/) - A popular marketing automation platform and email marketing service company. Goes well with mailgun.com which provides procedural e-mail services.
 * ![**C&B +1**](https://img.shields.io/badge/C%26B-%2B1-brightgreen.svg) [NimbleCRM](https://www.nimble.com/) - Offers browser widget and mobile-based sales force automation and social CRM solution for small and midsize businesses. The solution automatically populates customer profiles and interaction histories from contact lists, email conversations and social media activity across a range of popular platforms.
 * [Sharypic](https://www.sharypic.com/) - An event photo sharing service for gathering people and pictures in one place. Collaborate together in a unique gallery in real time.
+* [Sofia](https://www.sofia-post.com/en) - Review captions and schedule social posts from a photo sent in WhatsApp.
 
 
 #### Social networks
